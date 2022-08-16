@@ -774,22 +774,20 @@ Request HTTP Example:
 
 [source,http,options="nowrap"]
 ----
-POST /api/v1/linkmetadatas/obtain?link=http://www.naver.com HTTP/1.1
+POST /api/v1/linkmetadatas/obtain HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJMaW5rT2NlYW4gQVBJIFRva2VuIiwiaXNzIjoiTWVvZ3VyaSIsImlhdCI6MTY2MDU1MjcxMSwianRpIjoiaGFuaUBnbWFpbC5jb20iLCJhdWQiOiJHT09HTEUiLCJleHAiOjE2NjA1NTYzMTF9.y0-_tisBwzf078HmgX3aPJ2ohj67DyDX3uMyHkXvzSo
 Host: localhost:8080
 
 ----
 
-Request Parameters:
+Request body:
 
-|===
-|Parameter|Description
-
-|`+link+`
-|url 링크
-
-|===
+----
+{
+  "url" : "http://www.naver.com"
+}
+----
 
 Response Http Example:
 
