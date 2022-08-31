@@ -104,3 +104,11 @@ count | 카운트 조회 | countReactionGroup
 <li>Spring 의 PageImpl 사용</li>
 <li>서비스 계층에서도 활용 가능 하다</li>
 </ul>
+
+
+- 메서드 명
+   - `checkXXX` : void를 반환하며 내부적으로 예외를 터티를 가능성이 있는 인자에 대한 검증으로 사용
+       - e.g.) `Preconditions._checkNotNull()_`, `Preconditions._checkArgument()_`
+- 값 객체의 필드명
+   - 단일 필드인 경우 `value`,
+   - 컬렉션 필드인 경우 `values` 사용
